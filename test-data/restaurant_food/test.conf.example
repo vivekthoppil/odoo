@@ -1,0 +1,9 @@
+[options]
+; Copy to a private file and fill in your own values. Do not commit the copy.
+db_host = localhost
+db_port = 5432
+db_user = odoo
+db_password = <your password>
+http_port = 8071
+db_name = odoo20_food_test
+addons_path = <repo>/odoo/addons,<repo>/addons,<repo>/custom-addons
